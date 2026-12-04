@@ -1,0 +1,712 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f7f3ea" />
+    <meta
+      name="description"
+      content="Свежий хлеб, булочки, пирожные и торты ручной работы в пекарне «Тёплый хлеб»."
+    />
+    <title>Тёплый хлеб — ремесленная пекарня</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Manrope:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header" id="top">
+      <a class="brand" href="#top" aria-label="Тёплый хлеб — на главную">
+        <span class="brand-mark" aria-hidden="true">Т</span>
+        <span>ТЁПЛЫЙ ХЛЕБ</span>
+      </a>
+      <nav class="main-nav" aria-label="Главное меню">
+        <a href="#catalog">Каталог</a>
+        <a href="#quiz">Подбор десерта</a>
+        <a href="#about">О пекарне</a>
+        <a href="#order">Заказать</a>
+      </nav>
+      <a class="header-link" href="#order"
+        >Связаться с нами <span aria-hidden="true">↗</span></a
+      >
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-label="Открыть меню"
+        aria-expanded="false"
+        aria-controls="main-nav"
+      >
+        <span></span><span></span><span></span>
+      </button>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-overlay" aria-hidden="true"></div>
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Пекарня ручной работы</p>
+          <h1 id="hero-title">
+            Тепло, которое<br />можно <em>попробовать.</em>
+          </h1>
+          <p class="hero-description">
+            Каждый день печём хлеб, булочки и десерты из простых ингредиентов —
+            чтобы дома пахло уютом.
+          </p>
+          <a class="button button-dark" href="#catalog"
+            >Выбрать свежую выпечку <span aria-hidden="true">↓</span></a
+          >
+        </div>
+        <div class="hero-image reveal">
+          <img
+            src="pictures/1.jpg"
+            alt="Интерьер пекарни с витриной свежей выпечки"
+            fetchpriority="high"
+          />
+        </div>
+      </section>
+
+      <section
+        class="catalog section"
+        id="catalog"
+        aria-labelledby="catalog-title"
+      >
+        <div class="section-heading reveal">
+          <p class="eyebrow">Из нашей печи</p>
+          <h2 id="catalog-title">Каталог выпечки</h2>
+          <p>Выберите категорию и найдите что-нибудь к чаю.</p>
+        </div>
+
+        <div class="filters reveal" role="group" aria-label="Фильтр каталога">
+          <button
+            class="filter-button is-active"
+            type="button"
+            data-filter="all"
+            aria-pressed="true"
+          >
+            Все
+          </button>
+          <button
+            class="filter-button"
+            type="button"
+            data-filter="bread"
+            aria-pressed="false"
+          >
+            Хлеб и булочки
+          </button>
+          <button
+            class="filter-button"
+            type="button"
+            data-filter="pastries"
+            aria-pressed="false"
+          >
+            Пирожные
+          </button>
+          <button
+            class="filter-button"
+            type="button"
+            data-filter="cakes"
+            aria-pressed="false"
+          >
+            Торты
+          </button>
+        </div>
+
+        <div class="product-grid" aria-live="polite">
+          <article
+            class="product-card reveal"
+            data-category="cakes"
+            data-product-name="Шоколадный медовик"
+            data-product-price="2500"
+          >
+            <img
+              src="pictures/2.jpg"
+              alt="Шоколадный медовик из пекарни"
+              loading="lazy"
+            />
+            <span class="product-badge">Торт</span>
+            <div class="product-info">
+              <h3>Шоколадный медовик</h3>
+              <p>Мёд, шоколад и сливочный крем</p>
+              <span class="product-price">2 500 ₽</span>
+            </div>
+            <button
+              class="button-quick"
+              type="button"
+              aria-label="Быстрый заказ: Шоколадный медовик"
+            >
+              Заказать <span aria-hidden="true">↗</span>
+            </button>
+          </article>
+          <article
+            class="product-card reveal"
+            data-category="cakes"
+            data-product-name="Праздничный торт с ягодами"
+            data-product-price="3200"
+          >
+            <img
+              src="pictures/2a.jpg"
+              alt="Праздничный торт с ягодами из пекарни"
+              loading="lazy"
+            />
+            <span class="product-badge">Торт</span>
+            <div class="product-info">
+              <h3>Праздничный торт с ягодами</h3>
+              <p>Ягоды и воздушный крем</p>
+              <span class="product-price">3 200 ₽</span>
+            </div>
+            <button
+              class="button-quick"
+              type="button"
+              aria-label="Быстрый заказ: Праздничный торт с ягодами"
+            >
+              Заказать <span aria-hidden="true">↗</span>
+            </button>
+          </article>
+          <article
+            class="product-card reveal"
+            data-category="cakes"
+            data-product-name="Торт «Красный бархат»"
+            data-product-price="2800"
+          >
+            <img
+              src="pictures/2b.jpg"
+              alt="Торт «Красный бархат» из пекарни"
+              loading="lazy"
+            />
+            <span class="product-badge">Торт</span>
+            <div class="product-info">
+              <h3>Торт «Красный бархат»</h3>
+              <p>Бархатный бисквит и сырный крем</p>
+              <span class="product-price">2 800 ₽</span>
+            </div>
+            <button
+              class="button-quick"
+              type="button"
+              aria-label="Быстрый заказ: Торт «Красный бархат»"
+            >
+              Заказать <span aria-hidden="true">↗</span>
+            </button>
+          </article>
+          <article
+            class="product-card reveal"
+            data-category="bread"
+            data-product-name="Хлеб из печи с тёплой корочкой"
+            data-product-price="450"
+          >
+            <img
+              src="pictures/3.jpg"
+              alt="Хлеб из печи с тёплой корочкой"
+              loading="lazy"
+            />
+            <span class="product-badge">Хлеб</span>
+            <div class="product-info">
+              <h3>Хлеб из печи с тёплой корочкой</h3>
+              <p>Традиционная рецептура, хрустящая корочка</p>
+              <span class="product-price">450 ₽</span>
+            </div>
+            <button
+              class="button-quick"
+              type="button"
+              aria-label="Быстрый заказ: Хлеб из печи с тёплой корочкой"
+            >
+              Заказать <span aria-hidden="true">↗</span>
+            </button>
+          </article>
+          <article
+            class="product-card reveal"
+            data-category="bread"
+            data-product-name="Рулет с маком"
+            data-product-price="320"
+          >
+            <img
+              src="pictures/3a.jpg"
+              alt="Рулет с маком из пекарни"
+              loading="lazy"
+            />
+            <span class="product-badge">Выпечка</span>
+            <div class="product-info">
+              <h3>Рулет с маком</h3>
+              <p>Маковая начинка, нежное тесто</p>
+              <span class="product-price">320 ₽</span>
+            </div>
+            <button
+              class="button-quick"
+              type="button"
+              aria-label="Быстрый заказ: Рулет с маком"
+            >
+              Заказать <span aria-hidden="true">↗</span>
+            </button>
+          </article>
+          <article
+            class="product-card reveal"
+            data-category="bread"
+            data-product-name="Хлеб ручной работы"
+            data-product-price="500"
+          >
+            <img
+              src="pictures/3b.jpg"
+              alt="Хлеб ручной работы из пекарни"
+              loading="lazy"
+            />
+            <span class="product-badge">Хлеб</span>
+            <div class="product-info">
+              <h3>Хлеб ручной работы</h3>
+              <p>Авторская закваска</p>
+              <span class="product-price">500 ₽</span>
+            </div>
+            <button
+              class="button-quick"
+              type="button"
+              aria-label="Быстрый заказ: Хлеб ручной работы"
+            >
+              Заказать <span aria-hidden="true">↗</span>
+            </button>
+          </article>
+          <article
+            class="product-card reveal"
+            data-category="bread"
+            data-product-name="Булочки с изюмом к чаю"
+            data-product-price="180"
+          >
+            <img
+              src="pictures/3c.jpg"
+              alt="Булочки с изюмом к чаю"
+              loading="lazy"
+            />
+            <span class="product-badge">Булочка</span>
+            <div class="product-info">
+              <h3>Булочки с изюмом к чаю</h3>
+              <p>Пышные, с ароматным изюмом</p>
+              <span class="product-price">180 ₽</span>
+            </div>
+            <button
+              class="button-quick"
+              type="button"
+              aria-label="Быстрый заказ: Булочки с изюмом к чаю"
+            >
+              Заказать <span aria-hidden="true">↗</span>
+            </button>
+          </article>
+          <article
+            class="product-card reveal"
+            data-category="bread"
+            data-product-name="Сладкая выпечка к завтраку"
+            data-product-price="220"
+          >
+            <img
+              src="pictures/3d.jpg"
+              alt="Сладкая выпечка к завтраку из пекарни"
+              loading="lazy"
+            />
+            <span class="product-badge">Выпечка</span>
+            <div class="product-info">
+              <h3>Сладкая выпечка к завтраку</h3>
+              <p>Для утреннего кофе и чая</p>
+              <span class="product-price">220 ₽</span>
+            </div>
+            <button
+              class="button-quick"
+              type="button"
+              aria-label="Быстрый заказ: Сладкая выпечка к завтраку"
+            >
+              Заказать <span aria-hidden="true">↗</span>
+            </button>
+          </article>
+          <article
+            class="product-card reveal"
+            data-category="bread"
+            data-product-name="Белый хлеб на каждый день"
+            data-product-price="420"
+          >
+            <img
+              src="pictures/3e.jpg"
+              alt="Белый хлеб на каждый день"
+              loading="lazy"
+            />
+            <span class="product-badge">Хлеб</span>
+            <div class="product-info">
+              <h3>Белый хлеб на каждый день</h3>
+              <p>Мягкая мякоть, светлая корочка</p>
+              <span class="product-price">420 ₽</span>
+            </div>
+            <button
+              class="button-quick"
+              type="button"
+              aria-label="Быстрый заказ: Белый хлеб на каждый день"
+            >
+              Заказать <span aria-hidden="true">↗</span>
+            </button>
+          </article>
+          <article
+            class="product-card reveal"
+            data-category="pastries"
+            data-product-name="Клубничное пирожное"
+            data-product-price="290"
+          >
+            <img
+              src="pictures/4.jpg"
+              alt="Клубничное пирожное из пекарни"
+              loading="lazy"
+            />
+            <span class="product-badge">Пирожное</span>
+            <div class="product-info">
+              <h3>Клубничное пирожное</h3>
+              <p>Свежая клубника и сливки</p>
+              <span class="product-price">290 ₽</span>
+            </div>
+            <button
+              class="button-quick"
+              type="button"
+              aria-label="Быстрый заказ: Клубничное пирожное"
+            >
+              Заказать <span aria-hidden="true">↗</span>
+            </button>
+          </article>
+          <article
+            class="product-card reveal"
+            data-category="pastries"
+            data-product-name="Пирожное «Летнее ягодное»"
+            data-product-price="260"
+          >
+            <img
+              src="pictures/4a.jpg"
+              alt="Пирожное «Летнее ягодное» из пекарни"
+              loading="lazy"
+            />
+            <span class="product-badge">Десерт</span>
+            <div class="product-info">
+              <h3>Пирожное «Летнее ягодное»</h3>
+              <p>Ягодный мусс на шоколадной основе</p>
+              <span class="product-price">260 ₽</span>
+            </div>
+            <button
+              class="button-quick"
+              type="button"
+              aria-label="Быстрый заказ: Пирожное «Летнее ягодное»"
+            >
+              Заказать <span aria-hidden="true">↗</span>
+            </button>
+          </article>
+          <article
+            class="product-card reveal"
+            data-category="pastries"
+            data-product-name="Ореховое пирожное дня"
+            data-product-price="310"
+          >
+            <img
+              src="pictures/4b.jpg"
+              alt="Ореховое пирожное дня из пекарни"
+              loading="lazy"
+            />
+            <span class="product-badge">Пирожное</span>
+            <div class="product-info">
+              <h3>Ореховое пирожное дня</h3>
+              <p>Ореховый крем, хрустящая крошка</p>
+              <span class="product-price">310 ₽</span>
+            </div>
+            <button
+              class="button-quick"
+              type="button"
+              aria-label="Быстрый заказ: Ореховое пирожное дня"
+            >
+              Заказать <span aria-hidden="true">↗</span>
+            </button>
+          </article>
+          <article
+            class="product-card reveal"
+            data-category="pastries"
+            data-product-name="Шоколадный фондан"
+            data-product-price="340"
+          >
+            <img
+              src="pictures/4c.jpg"
+              alt="Шоколадный фондан из пекарни"
+              loading="lazy"
+            />
+            <span class="product-badge">Десерт</span>
+            <div class="product-info">
+              <h3>Шоколадный фондан</h3>
+              <p>Тёплый шоколад с жидким центром</p>
+              <span class="product-price">340 ₽</span>
+            </div>
+            <button
+              class="button-quick"
+              type="button"
+              aria-label="Быстрый заказ: Шоколадный фондан"
+            >
+              Заказать <span aria-hidden="true">↗</span>
+            </button>
+          </article>
+        </div>
+      </section>
+
+      <section class="quiz section" id="quiz" aria-labelledby="quiz-title">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Индивидуальный подбор</p>
+          <h2 id="quiz-title">Подберём идеальный десерт за 3 шага</h2>
+          <p>
+            Ответьте на три коротких вопроса — и предложим выпечку под ваш повод
+            и вкус.
+          </p>
+        </div>
+
+        <div class="quiz-wrapper reveal">
+          <div
+            class="quiz-progress"
+            role="progressbar"
+            aria-label="Прогресс квиза"
+          >
+            <span class="quiz-step-dot is-active"></span>
+            <span class="quiz-step-dot"></span>
+            <span class="quiz-step-dot"></span>
+            <span class="quiz-step-text"
+              >Шаг <span class="quiz-current-step">1</span> из 3</span
+            >
+          </div>
+
+          <div class="quiz-step is-active" data-step="1">
+            <p class="quiz-question">На какой повод выбираете десерт?</p>
+            <div class="quiz-options">
+              <button
+                type="button"
+                class="quiz-option"
+                data-answer="occasion"
+                data-value="к чаю"
+              >
+                К чаю
+              </button>
+              <button
+                type="button"
+                class="quiz-option"
+                data-answer="occasion"
+                data-value="день рождения"
+              >
+                День рождения
+              </button>
+              <button
+                type="button"
+                class="quiz-option"
+                data-answer="occasion"
+                data-value="в подарок"
+              >
+                В подарок
+              </button>
+            </div>
+            <div class="quiz-footer">
+              <button type="button" class="quiz-next" disabled>Далее →</button>
+            </div>
+          </div>
+
+          <div class="quiz-step" data-step="2" hidden>
+            <p class="quiz-question">Какой вкус предпочитаете?</p>
+            <div class="quiz-options">
+              <button
+                type="button"
+                class="quiz-option"
+                data-answer="taste"
+                data-value="шоколадный"
+              >
+                Шоколадный
+              </button>
+              <button
+                type="button"
+                class="quiz-option"
+                data-answer="taste"
+                data-value="ягодный"
+              >
+                Ягодный
+              </button>
+              <button
+                type="button"
+                class="quiz-option"
+                data-answer="taste"
+                data-value="классический"
+              >
+                Классический
+              </button>
+            </div>
+            <div class="quiz-footer">
+              <button type="button" class="quiz-back">← Назад</button>
+              <button type="button" class="quiz-next" disabled>Далее →</button>
+            </div>
+          </div>
+
+          <div class="quiz-step" data-step="3" hidden>
+            <p class="quiz-question">На сколько гостей нужно десерта?</p>
+            <div class="quiz-options">
+              <button
+                type="button"
+                class="quiz-option"
+                data-answer="guests"
+                data-value="1-2"
+              >
+                На 1–2 гостя
+              </button>
+              <button
+                type="button"
+                class="quiz-option"
+                data-answer="guests"
+                data-value="3-6"
+              >
+                На 3–6 гостей
+              </button>
+              <button
+                type="button"
+                class="quiz-option"
+                data-answer="guests"
+                data-value="6+"
+              >
+                На компанию (6+)
+              </button>
+            </div>
+            <div class="quiz-footer">
+              <button type="button" class="quiz-back">← Назад</button>
+              <button type="button" class="quiz-next" disabled>
+                Показать рекомендацию →
+              </button>
+            </div>
+          </div>
+
+          <div class="quiz-result" hidden>
+            <p class="quiz-question">Вот ваш идеальный десерт:</p>
+            <div class="quiz-result-card">
+              <img src="" alt="" class="quiz-result-img" />
+              <div class="quiz-result-info">
+                <span class="quiz-result-badge">Торт</span>
+                <h3 class="quiz-result-name">Название</h3>
+                <p class="quiz-result-desc">Описание</p>
+                <span class="quiz-result-price">0 ₽</span>
+              </div>
+              <button type="button" class="quiz-order button button-dark">
+                Оформить этот заказ
+              </button>
+            </div>
+            <div class="quiz-footer">
+              <button type="button" class="quiz-back">
+                Вернуться к началу квиза
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="about section" id="about" aria-labelledby="about-title">
+        <div class="about-copy reveal">
+          <p class="eyebrow">Наша история</p>
+          <h2 id="about-title">Печём с заботой<br />и не спеша.</h2>
+          <p>
+            Для нас хорошая выпечка начинается с внимания к деталям: понятные
+            ингредиенты, проверенные рецепты и время, чтобы тесто поднялось как
+            следует. Каждый день готовим небольшими партиями — для вашего
+            завтрака, встречи или просто приятного вечера.
+          </p>
+        </div>
+        <div class="about-gallery reveal">
+          <img
+            src="pictures/1a.jpg"
+            alt="Рабочее пространство пекарни"
+            loading="lazy"
+          />
+          <img
+            src="pictures/1b.jpg"
+            alt="Свежая выпечка в пекарне"
+            loading="lazy"
+          />
+        </div>
+      </section>
+
+      <section class="order section" id="order" aria-labelledby="order-title">
+        <div class="section-heading reveal">
+          <p class="eyebrow">К празднику или к завтраку</p>
+          <h2 id="order-title">Оставить заказ</h2>
+          <p>Расскажите, что хотите заказать, — мы свяжемся с вами.</p>
+        </div>
+        <form class="order-form reveal" id="order-form">
+          <label>
+            Ваше имя
+            <input
+              type="text"
+              name="name"
+              autocomplete="name"
+              placeholder="Как к вам обращаться"
+              required
+            />
+          </label>
+          <label>
+            Телефон
+            <input
+              type="tel"
+              name="phone"
+              autocomplete="tel"
+              placeholder="+7 (___) ___-__-__"
+              required
+            />
+          </label>
+          <label>
+            Что хотите заказать?
+            <select name="category" required>
+              <option value="" selected disabled>Выберите категорию</option>
+              <option value="bread">Хлеб и булочки</option>
+              <option value="pastries">Пирожные</option>
+              <option value="cakes">Торт на заказ</option>
+            </select>
+          </label>
+          <label>
+            Детали заказа
+            <textarea
+              name="details"
+              rows="4"
+              placeholder="Количество, дата и пожелания"
+            ></textarea>
+          </label>
+          <button class="button" type="submit">
+            Отправить заявку <span aria-hidden="true">↗</span>
+          </button>
+          <p class="form-note">
+            Заявка приходит в Telegram пекарни «Тёплый хлеб» (настройте токен
+            бота в script.js).
+          </p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true">Т</span>
+        <span>ТЁПЛЫЙ ХЛЕБ</span>
+      </a>
+      <p>Свежая выпечка, сделанная с заботой.</p>
+      <a href="#top">Наверх ↑</a>
+    </footer>
+
+    <div
+      class="modal"
+      id="order-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="order-modal-title"
+    >
+      <div class="modal-overlay" data-modal-close></div>
+      <div class="modal-card">
+        <button class="modal-close" data-modal-close aria-label="Закрыть">
+          ×
+        </button>
+        <h3 id="order-modal-title">Заявка отправлена!</h3>
+        <p>
+          Ваша заявка отправлена в Telegram пекарни «Тёплый хлеб».<br />
+          Мы свяжемся с вами в течение 10 минут.
+        </p>
+        <button class="button button-dark" data-modal-close>Отлично</button>
+      </div>
+    </div>
+    <a href="../../index.html#cases" class="portfolio-link" aria-label="Вернуться в портфолио Neura">
+      <span class="portfolio-arrow" aria-hidden="true">←</span>
+      <span>В портфолио Neura</span>
+    </a>
+  </body>
+</html>
