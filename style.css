@@ -876,6 +876,46 @@ button.float-card-two:focus-visible {
   min-height: 0;
   object-fit: contain;
 }
+.education-preview {
+  width: 100%;
+  min-height: 360px;
+  padding: clamp(30px, 5vw, 64px);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  color: #f8f5ed;
+  background:
+    radial-gradient(
+      circle at 75% 22%,
+      rgba(193, 154, 85, 0.72),
+      transparent 25%
+    ),
+    linear-gradient(145deg, #304c3e 0%, #23392f 100%);
+  font-family: "DM Sans", "Segoe UI", sans-serif;
+}
+.education-preview > span,
+.education-preview small {
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+.education-preview strong {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(34px, 5vw, 64px);
+  font-weight: 500;
+  line-height: 1.08;
+}
+.education-preview em {
+  color: #d7a47a;
+  font-weight: 500;
+}
+.education-preview-mark {
+  width: 34px;
+  height: 34px;
+  color: #d7a47a;
+  margin-bottom: 14px;
+  display: block;
+}
 .case-content {
   display: flex;
   flex-direction: column;
